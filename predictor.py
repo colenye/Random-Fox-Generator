@@ -1,5 +1,5 @@
-# Run this in command line:
-# yolo predict model=yolo26n.pt source='https://ultralytics.com/images/bus.jpg'
+# Run this in command line on the directory with the image:
+# yolo predict model=yolo26n.pt source='https://ultralytics.com/images/object.jpg'
 
 from ultralytics import YOLO
 

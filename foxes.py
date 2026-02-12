@@ -18,5 +18,5 @@ else:
 
 imgResponse = requests.get(json["image"])
 
-with open("fox.jpg", "wb") as file:
+with open("images/fox.jpg", "wb") as file:
     file.write(imgResponse.content)
